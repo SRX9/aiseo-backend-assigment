@@ -6,9 +6,16 @@ TypeScript Express API showcasing advanced caching, burst-friendly rate limiting
 
 ```bash
 npm install
-npm run dev 
+npm run dev // To run the server
 ```
 
+## How to Test
+- Run the server
+- Open Postman or Install VSCode extension HttpYac
+- Go to file `test.http`
+- There all potential Endpoints are given to fire and test
+- If you have httpyak extension installed, you will be able to directly click on button above api to fire it
+- Else Open Postman and paste the given URLs
 
 ## Endpoints
 
