@@ -1,0 +1,15 @@
+@id = 4
+
+GET http://localhost:3000/users/{{id}}
+
+POST http://localhost:3000/users
+Content-Type: application/json
+{
+  "name": "Naruto Doe",
+  "email": "Naruto@example.com"
+}
+
+DELETE http://localhost:3000/cache
+
+GET http://localhost:3000/cache-status
+
